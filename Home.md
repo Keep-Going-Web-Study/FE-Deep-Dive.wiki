@@ -1,11 +1,11 @@
 # Deep Dive STUDY
 
 ## 스터디 개요
-- [목적](./스터디 목적)
-- [방식](./스터디 방식)
-- [그라운드 룰](./스터디 그라운드 룰)
-- [일정](./스터디 일정)
-- [멤버](./스터디 멤버)
+- [목적](./Purpose.md)
+- [방식](./Method.md)
+- [그라운드 룰](./StudyGroundRules.md)
+- [일정](./Schedule.md)
+- [멤버](./Members.md)
 
 ## 룰 
 - [커밋 룰](./CommitRules.md)
