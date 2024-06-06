@@ -4,7 +4,7 @@
 - [목적](./StudyPurpose.md)
 - [방식](./StudyMethod.md)
 - [그라운드 룰](./StudyGroundRules.md)
-- [날짜](./StudyDate.md)
+- [일정](./StudySchedule.md)
 - [멤버](./Members.md)
 
 ## 룰 
