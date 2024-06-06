@@ -10,6 +10,7 @@
 - [그라운드 룰](./GroundRules)
 - [커밋 룰](./CommitRules)
 - [이슈 룰](./IssueRules)
+- [PR 룰](./PRRules)
 
 ## 스터디 로그 
 - [Log 0](./Log0)
