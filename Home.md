@@ -16,3 +16,6 @@
 
 ## 스터디 회고 
 - [스터디 회고](./Retrospectives)
+
+## 운영자 
+- [PR 룰](./PRRules)
