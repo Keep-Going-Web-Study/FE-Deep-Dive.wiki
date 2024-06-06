@@ -11,6 +11,7 @@
 - [커밋 룰](./CommitRules)
 - [이슈 룰](./IssueRules)
 - [PR 룰](./PRRules)
+- [자료업로드](./Upload)
 
 ## 스터디 로그 
 - [스터디 로그](./Logs)
