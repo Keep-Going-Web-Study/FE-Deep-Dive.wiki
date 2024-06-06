@@ -2,9 +2,9 @@
 
 ## 스터디 개요
 - [목적](./Purpose)
-- [방식](./Method)
 - [일정](./Schedule)
 - [멤버](./Members)
+- [방식](./Method)
 
 ## 스터디 그라운드 룰 
 - [그라운드 룰](./GroundRules)
