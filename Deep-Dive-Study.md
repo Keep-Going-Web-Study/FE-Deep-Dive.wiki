@@ -5,12 +5,12 @@
 - [멤버](./Members)
 
 ## 스터디 그라운드 룰 
-- [그라운드 룰](./StudyGroundRules)
+- [그라운드 룰](./GroundRules)
 - [커밋 룰](./CommitRules)
 - [이슈 룰](./IssueRules)
 
 ## 스터디 로그 
-- [스터디 로그](./StudyLog)
+- [스터디 로그](./Logs)
 
 ## 스터디 회고 
 - [스터디 회고](./Retrospectives)
