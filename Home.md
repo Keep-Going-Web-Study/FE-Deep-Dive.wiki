@@ -8,10 +8,10 @@
 
 ## 스터디 그라운드 룰 
 - [그라운드 룰](./GroundRules)
+- [자료업로드](./Upload)
 - [커밋 룰](./CommitRules)
 - [이슈 룰](./IssueRules)
 - [PR 룰](./PRRules)
-- [자료업로드](./Upload)
 
 ## 스터디 로그 
 - [스터디 로그](./Logs)
