@@ -1,5 +1,3 @@
-# Deep Dive STUDY
-
 ## 스터디 개요
 - [목적](./Purpose.md)
 - [방식](./Method.md)
