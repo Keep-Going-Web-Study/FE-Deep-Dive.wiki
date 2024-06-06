@@ -1,5 +1,3 @@
-<br>
-<br>
 **커뮤니케이션 플랫폼** [디스코드](https://discord.gg/BdeZUueXbj) 
 <br>
 > `스터디 관련 채널` 
