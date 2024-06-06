@@ -8,11 +8,11 @@
 - [멤버](./Members.md)
 
 ## 룰 
-[커밋 룰](./CommitRules.md)
-[이슈 룰](./IssueRules.md)
+- [커밋 룰](./CommitRules.md)
+- [이슈 룰](./IssueRules.md)
 
 ## 스터디 로그 
-[스터디 로그](./StudyLog)
+- [스터디 로그](./StudyLog)
 
 ## 스터디 회고 
-[스터디 회고](./Retrospectives)
+- [스터디 회고](./Retrospectives)
