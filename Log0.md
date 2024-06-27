@@ -5,6 +5,6 @@
 | **날짜** | 2024-06-07 FRI |
 | **인원** | 전원 참석 5/5 |
 | **범위** | OT: 스터디에 관한 전반적인 부분을 안내하고 정했습니다.  |
-| **참고 자료**  | [노션링크](https://sienna-planet.notion.site/OT-a8727e1ceaba4a1498be66f123a5335a?pvs=4) |
-| **공지 & 특이 사항**  | |
+| **참고자료**  | [노션링크](https://sienna-planet.notion.site/OT-a8727e1ceaba4a1498be66f123a5335a?pvs=4) |
+| **공지 & 특이사항**  | |
 
